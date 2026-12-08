@@ -11,7 +11,7 @@ import net.minecraft.world.item.equipment.ArmorMaterial;
 import net.minecraft.world.item.equipment.trim.TrimMaterial;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -39,11 +39,11 @@ public class ModContent {
     public static final Item LEAD_INGOT = registerItem("lead_ingot", Item::new, new Item.Properties().trimMaterial(trimKey("lead")));
     public static final Item SILVER_INGOT = registerItem("silver_ingot", Item::new, new Item.Properties().trimMaterial(trimKey("silver")));
     public static final Item TIN_INGOT = registerItem("tin_ingot", Item::new, new Item.Properties().trimMaterial(trimKey("tin")));
-    public static final Block STEEL_BLOCK = registerBlock("steel_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).sound(SoundType.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
-    public static final Block BRONZE_BLOCK = registerBlock("bronze_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).sound(SoundType.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
-    public static final Block LEAD_BLOCK = registerBlock("lead_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).sound(SoundType.COPPER).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
-    public static final Block SILVER_BLOCK = registerBlock("silver_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).sound(SoundType.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
-    public static final Block TIN_BLOCK = registerBlock("tin_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PINK).sound(SoundType.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
+    public static final Block STEEL_BLOCK = registerBlock("steel_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).sound(BlockSoundSets.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
+    public static final Block BRONZE_BLOCK = registerBlock("bronze_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).sound(BlockSoundSets.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
+    public static final Block LEAD_BLOCK = registerBlock("lead_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).sound(BlockSoundSets.COPPER).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
+    public static final Block SILVER_BLOCK = registerBlock("silver_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).sound(BlockSoundSets.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
+    public static final Block TIN_BLOCK = registerBlock("tin_block", Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PINK).sound(BlockSoundSets.METAL).strength(5f, 6f).requiresCorrectToolForDrops(), new Item.Properties());
     public static final Item STEEL_NUGGET = registerItem("steel_nugget", Item::new, new Item.Properties());
     public static final Item BRONZE_NUGGET = registerItem("bronze_nugget", Item::new, new Item.Properties());
     public static final Item LEAD_NUGGET = registerItem("lead_nugget", Item::new, new Item.Properties());
